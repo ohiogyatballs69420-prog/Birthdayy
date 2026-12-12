@@ -1,10 +1,10 @@
 (async()=>{const S=await loadPublic();
 document.documentElement.style.setProperty('--a',S.theme.a);document.documentElement.style.setProperty('--b',S.theme.b);
 const nm=esc(S.nickname||S.name);
-$('#pop').innerHTML=`🎉 HAPPY BIRTHDAY, ${esc(S.name).toUpperCase()}! 🎂`;$('#popSub').textContent=S.sub;
+$('#pop').innerHTML=`(っ◔◡◔)っ🎉Happy Birthday, ${esc(S.name).toUpperCase()}! 🎂`;$('#popSub').textContent=S.sub;
 $('#h1').innerHTML=`Happy Birthday,<br>${esc(S.name)}!`;$('#heroMsg').textContent=S.hero;$('#heroImg').src=img(S.heroPhoto,'Hero photo');
 $('#abImg').src=img(S.about.photo,'Our photo');const A=S.about;
-$('#abTxt').innerHTML=`<p class="hand">${esc(S.fullName)} · “${nm}”</p><p>${esc(A.intro)}</p><p><b>What makes you special:</b> ${esc(A.special)}</p><p><b>What I admire:</b> ${esc(A.admire)}</p><p><b>What you mean to me:</b> ${esc(A.important)}</p><p><i>${esc(A.bond)}</i></p>`;
+$('#abTxt').innerHTML=`<p class="hand">${esc(S.fullName)} · “${nm}”</p><p>${esc(A.intro)}</p><p><b>What makes you special a.k.a Autistic:</b> ${esc(A.special)}</p><p><b>What I admire:</b> ${esc(A.admire)}</p><p><b>What you mean to me:</b> ${esc(A.important)}</p><p><i>${esc(A.bond)}</i></p>`;
 $('#tl').innerHTML=S.timeline.map(e=>`<div class="ev glass reveal"><span class="ic">${esc(e.icon||'✨')}</span><small>${esc(e.date)}</small><h3>${esc(e.title)}</h3><p>${esc(e.text)}</p>${e.photo?`<img loading="lazy" src="${esc(e.photo)}" alt="">`:''}</div>`).join('');
 $('#wg').innerHTML=S.wishes.map(w=>`<div class="glass reveal"><b>${esc(w.t)}</b><p>${esc(w.x)}</p></div>`).join('');
 $('#fm').textContent=S.finalMsg;$('#fImg').src=img(S.finalPhoto,'Us together');
