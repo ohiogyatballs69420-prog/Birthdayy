@@ -10,10 +10,10 @@
 //    takes priority over this file.
 // ============================================================
 const captions=[
-"Caption for photo 1","Caption for photo 2","Caption for photo 3","Caption for photo 4","Caption for photo 5",
-"Caption for photo 6","Caption for photo 7","Caption for photo 8","Caption for photo 9","Caption for photo 10",
-"Caption for photo 11","Caption for photo 12","Caption for photo 13","Caption for photo 14","Caption for photo 15",
-"Caption for photo 16","Caption for photo 17","Caption for photo 18","Caption for photo 19","Caption for photo 20"];
+"Scrolling random BS on YT","Awww","Filter Spamming hehe","This one Lowk came good tbh","Not TUfffff",
+"Sleepy Baby😴😪🫩","Stronkk💪💪","🥀🙏🫂","No way ur nonchalnt if ur gonna smile and be jolly like that the whole day","Not single thought in that brain",
+"(👉ﾟヮﾟ)👉  👈(ﾟヮﾟ👈)","Umm🤯😯","Looks like some1's abt to swear","Torturing my teddy","'Bouncing on balls'✌️😌",
+"WHAT RU DOING TO MY TEDDY!  ","😛","'STOP RECORDING ILL KILL YOU!'","😜","Ok Maam"];
 window.DEFAULTS={
 name:"Tani",nickname:"Susumbre/Petewtoe",fullName:"Tani Patel",
 sub:"Another trip around the sun, and I'm so lucky I get to watch you shine!  (cringeee ikkk I wanna troll you a bitt).",
