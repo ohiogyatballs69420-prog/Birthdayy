@@ -12,7 +12,7 @@ tagline:"One year. Two idiots. An unreasonable amount of memories.",
 
 stats:{                        // v = number, est:true = estimate
  messages:{v:120000,est:true}, hours:{v:300,est:true}, lateNights:{v:80,est:true},
- topWord:"bro",                // most used word (text)
+ topWord:"GANG!",                // most used word (text)
  arguments:{v:4}, decisions:{v:99,est:true}, jokes:{v:10000}, annoyed:{v:1000,est:true}
 },
 
