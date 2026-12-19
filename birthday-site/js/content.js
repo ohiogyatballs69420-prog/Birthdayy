@@ -29,3 +29,4 @@ timeline:[
 letter:"Dear Tani,\n\nThere are things I never say out loud, so I'm writing them here. Thank you for every laugh, every secret kept, every time you stood by me.kept me entertained.\n\nYou make my life better. Happy Birthday.\n\nAlways yours Bestfriend and helping hand, Pinky(The tuff nonchalant boy Saniddhya Das).",
 wishes:[{t:"From the heart",x:"Thank you for being my safe place,Lore Teller,Susumbre,Lore Dump and Whatnot."},{t:"Inside joke",x:"Kyaa aap Susumbre??😄"},{t:"For your future",x:"May this year give you everything you deserve and more,I would wish you the best But you already have me as ur friend."},{t:"Appreciation",x:"Tani Appreciation☑️😜 idk what to else to say."}],
 finalMsg:"Here's To Many More Memories Together! YAY!"};
+DEFAULTS.music="images/song.mp3";
