@@ -18,7 +18,7 @@ window.DEFAULTS={
 name:"Tani",nickname:"Susumbre/Petewtoe",fullName:"Tani Patel",
 sub:"Another trip around the sun, and I'm so lucky I get to watch you shine!  (cringeee ikkk I wanna troll you a bitt).",
 hero:"Another year of you being the best part of my days. I built this little Birthday Website just for you so that you enjoy ur special Day.",
-music:"",heroPhoto:"images/hero.jpg",finalPhoto:"images/final.jpg",theme:{a:"#ff6ab5",b:"#7c5cff"},
+music:"song.mp3",heroPhoto:"images/hero.jpg",finalPhoto:"images/final.jpg",theme:{a:"#ff6ab5",b:"#7c5cff"},
 photos:captions.map((c,i)=>({url:`images/${String(i+1).padStart(2,"0")}.jpg`,caption:c})),
 about:{photo:"images/about.jpg",intro:"You're the person whom I look for at these family meetings to Talk to and acc have fun.",special:"Your laugh,your loyalty,the way you make ordinary days feel like adventures and talking to you just makes my day.",admire:"How you keep going, how you care, and how you stay yourself no matter what and protect your peace.",important:"You're one of best friends I got to choose and I am Proud of this decision, and I'd choose you again.",bond:"In this lifetime and the next, wherever we land, I hope the universe keeps putting us on the same path.(Cringy Ik but felt right to put it)"},
 timeline:[
